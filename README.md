@@ -50,6 +50,7 @@
 | Project | Description | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
 | **⚡ PulseFit Gym** | Full-stack high-energy gym & training club web application with interactive class timetable, BMI & TDEE calculator, membership pricing, and live booking/newsletter database. | `HTML5`, `Tailwind CSS`, `JavaScript`, `Python`, `SQLite` | [🌐 Live Demo](https://pulsefit-gym-cvm3.onrender.com/) · [💻 GitHub Repo](https://github.com/ShivamKumarKeshari-123/pulsefit-gym) |
+| **🌱 Smart Farming (Fasal)** | Full-stack smart farming web application with crop management, weather & irrigation insights, JWT authentication, and contact API. | `React`, `Vite`, `Node.js`, `Express`, `MongoDB` | [🌐 Live Demo](https://smart-farming-web-application-1.onrender.com/) · [💻 GitHub Repo](https://github.com/ShivamKumarKeshari-123/smart-farming-web-application) |
 
 ---
 
