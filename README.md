@@ -45,6 +45,14 @@
 
 ---
 
+### 🚀 Featured Projects
+
+| Project | Description | Tech Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **⚡ PulseFit Gym** | Full-stack high-energy gym & training club web application with interactive class timetable, BMI & TDEE calculator, membership pricing, and live booking/newsletter database. | `HTML5`, `Tailwind CSS`, `JavaScript`, `Python`, `SQLite` | [🌐 Live Demo](https://pulsefit-gym-cvm3.onrender.com/) · [💻 GitHub Repo](https://github.com/ShivamKumarKeshari-123/pulsefit-gym) |
+
+---
+
 ### 📊 GitHub Stats
 
 <div align="center">
